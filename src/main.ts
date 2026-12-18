@@ -18,6 +18,7 @@ import {
  * The plugin's entry point. Obsidian creates one instance of this class
  * when the plugin is enabled and calls {@link MyPlugin.onload}.
  */
+// eslint-disable-next-line obsidianmd/no-unsupported-api
 export default class MyPlugin extends Plugin {
 	/** The current settings, loaded in {@link MyPlugin.onload}. */
 	settings!: MyPluginSettings;
