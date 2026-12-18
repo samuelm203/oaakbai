@@ -1,11 +1,11 @@
 {
-	"id": "sample-plugin",
-	"name": "Sample Plugin",
-	"version": "1.0.0",
-	"minAppVersion": "1.0.0",
-	"description": "Demonstrates some of the capabilities of the Obsidian API.",
-	"author": "Obsidian",
-	"authorUrl": "https://obsidian.md",
-	"fundingUrl": "https://obsidian.md/pricing",
+	"id": "oaakbai",
+	"name": "oaakbai",
+	"version": "0.1.0",
+	"minAppVersion": "0.1.0",
+	"description": "Obsidian Plugin",
+	"author": "samuelm203",
+	"authorUrl": "https://www.samuelming.ch/",
+	"fundingUrl": "https://www.samuelming.ch/",
 	"isDesktopOnly": false
 }
